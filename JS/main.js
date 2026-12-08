@@ -50,11 +50,7 @@ gsap.utils.toArray("article").forEach(function(article) {
 })
 
 function toggleDark() {
-    document.body.classList.toggle('dark')
-    localStorage.setItem('dark', document.body.classList.contains('dark'))
+    const isDark = document.documentElement.classList.toggle('dark')
+    localStorage.setItem('dark', isDark)
 }
-
-// Al cargar la pagina, revisar si dark mode estaba activo
-if (localStorage.getItem('dark') === 'true') {
-    document.body.classList.add('dark')
-}
+ 
