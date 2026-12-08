@@ -13,7 +13,7 @@
     --border-nota: #ebe7e1;
 }
 
-body.dark {
+html.dark {
     --bg-primary: #0f0f0f;
     --bg-card: #1a1a1a;
     --text-primary: #f0f0f0;
@@ -46,6 +46,10 @@ body.dark {
 }
 
 /* ===== BASE ===== */
+html {
+    background-color: var(--bg-primary);
+}
+
 body {
     margin: 0;
     padding: 0;
@@ -142,7 +146,7 @@ main {
     margin-bottom: 32px;
 }
 
-body.dark .bienvenida-advertencia {
+html.dark .bienvenida-advertencia {
     background: #2a2500;
     border-left: 3px solid #f0c000;
     color: #d4b800;
