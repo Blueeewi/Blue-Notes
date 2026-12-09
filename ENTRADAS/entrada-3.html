@@ -3,17 +3,18 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script>
+            // Aplicar el tema antes de cargar los estilos para evitar el flash blanco.
+            if (localStorage.getItem('dark') === 'true') {
+                document.documentElement.classList.add('dark');
+            }
+        </script>
         <title>Tercera Entrada - BlueNotes</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+        
         <link rel="stylesheet" href="../CSS/style.css">
-
-        <script>
-            if (localStorage.getItem('dark') === 'true') {
-                document.body.classList.add('dark')
-            }
-        </script>
 
     </head>
 
